@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Havne Fish Market</title>
+  <meta name="description" content="Questions, wholesale orders and smokehouse enquiries at Havne, Bergen's working fish market." />
+  <meta property="og:title" content="Contact — Havne Fish Market" />
+  <meta property="og:image" content="/havne/og-image.svg" />
+  <link rel="icon" type="image/svg+xml" href="/havne/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header id="site-header" data-page="contact"></header>
+
+  <main>
+    <section class="page-hero page-hero-contact">
+      <p class="kicker">Contact</p>
+      <h1>Ask the market.<br /><em>Someone always answers.</em></h1>
+      <p class="lede">Wholesale orders, smokehouse bookings, or a question about what's in season — the market office sits above the cold room and replies by the end of the day.</p>
+    </section>
+
+    <section class="contact-grid section">
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic">
+            <option>Wholesale order</option>
+            <option>Smokehouse order</option>
+            <option>What's in season?</option>
+            <option>Market stall enquiry</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="btn btn-salmon" type="submit">Send to the office</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="contact-side">
+        <div class="side-card">
+          <p class="kicker">The market</p>
+          <p><strong>Havne fisketorg</strong><br />Torget 1, 5003 Bergen<br />Norway</p>
+        </div>
+        <div class="side-card">
+          <p class="kicker">Hours</p>
+          <p><strong>Daily</strong> 07:00 – 17:00<br /><strong>Smokehouse</strong> 08:00 – 18:00<br /><strong>Closed</strong> 17 May &amp; Christmas Day</p>
+        </div>
+        <div class="side-card">
+          <p class="kicker">Write</p>
+          <p><a href="mailto:kontor@havne.no">kontor@havne.no</a><br /><a href="tel:+4755531210">+47 55 53 12 10</a></p>
+        </div>
+        <div class="side-card side-card-img">
+          <img src="/havne/img/harbour-nusfjord.jpg" alt="A harbour with boats and red houses at Nusfjord" />
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>

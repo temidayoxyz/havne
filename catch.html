@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Today's Catch — Havne Fish Market</title>
+  <meta name="description" content="The daily catch board at Havne, Bergen — species, origin boat, and this morning's prices. Chalk, not print." />
+  <meta property="og:title" content="Today's Catch — Havne Fish Market" />
+  <meta property="og:image" content="/havne/og-image.svg" />
+  <link rel="icon" type="image/svg+xml" href="/havne/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header id="site-header" data-page="catch"></header>
+
+  <main>
+    <section class="page-hero page-hero-catch">
+      <p class="kicker">Today's catch</p>
+      <h1>Friday's board.<br /><em>Written at dawn.</em></h1>
+      <p class="lede">Prices from the 05:00 landing, written in chalk by each stall. What's below is what's on the ice right now.</p>
+    </section>
+
+    <!-- PRICE BOARD -->
+    <section class="board section">
+      <div class="board-card">
+        <div class="board-head">
+          <span>Species</span><span>Boat</span><span>Price / kg</span>
+        </div>
+        <div class="board-row reveal"><span class="b-name">Wild salmon</span><span class="b-boat">Skarv</span><span class="b-price">189 kr</span></div>
+        <div class="board-row reveal"><span class="b-name">Lofoten cod</span><span class="b-boat">Nordhav</span><span class="b-price">189 kr</span></div>
+        <div class="board-row reveal"><span class="b-name">Mackerel</span><span class="b-boat">Søster</span><span class="b-price">79 kr</span></div>
+        <div class="board-row reveal"><span class="b-name">Fjord prawns</span><span class="b-boat">Havly</span><span class="b-price">249 kr</span></div>
+        <div class="board-row reveal"><span class="b-name">Haddock</span><span class="b-boat">Søster</span><span class="b-price">119 kr</span></div>
+        <div class="board-row reveal"><span class="b-name">Halibut</span><span class="b-boat">Skarv</span><span class="b-price">349 kr</span></div>
+        <div class="board-row reveal"><span class="b-name">Monkfish</span><span class="b-boat">Havly</span><span class="b-price">289 kr</span></div>
+        <div class="board-row reveal"><span class="b-name">King crab</span><span class="b-boat">Nordhav</span><span class="b-price">549 kr</span></div>
+        <div class="board-row reveal"><span class="b-name">Blue mussels</span><span class="b-boat">Øybo</span><span class="b-price">69 kr</span></div>
+        <div class="board-row reveal"><span class="b-name">Sea urchin</span><span class="b-boat">Øybo</span><span class="b-price">99 kr each</span></div>
+        <p class="board-note">Boats that landed nothing worth selling don't appear on the board. That's the rule.</p>
+      </div>
+    </section>
+
+    <!-- SOLD OUT -->
+    <section class="soldout section">
+      <div class="soldout-img">
+        <img src="/havne/img/market-ice.jpg" alt="Fresh fish and seafood on display at the outdoor market" />
+      </div>
+      <div class="soldout-body">
+        <p class="kicker">If it's gone</p>
+        <h2>The smokehouse<br />doesn't sleep.</h2>
+        <p>When the counter empties, the fish goes to the smokehouse behind the market: cold-smoked salmon, hot-smoked mackerel, and gravlax that cures for three days. The smokehouse keeps its own hours — usually until the smell calls it home.</p>
+        <div class="smoke-facts">
+          <div class="sfact"><span class="snum">3</span><span>days for gravlax</span></div>
+          <div class="sfact"><span class="snum">4</span><span>hours cold-smoke</span></div>
+          <div class="sfact"><span class="snum">30</span><span>kg smoked daily</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEASONAL -->
+    <section class="seasonal section">
+      <div class="seasonal-head">
+        <p class="kicker">Seasonal</p>
+        <h2>What's running<br />this month.</h2>
+      </div>
+      <div class="seasonal-grid">
+        <div class="season-cell reveal"><span>Now</span><p>Salmon, mackerel, prawns — the summer run is at its peak.</p></div>
+        <div class="season-cell reveal"><span>Next</span><p>Cod returns to the fjords in September, and the winter board begins.</p></div>
+        <div class="season-cell reveal"><span>Soon</span><p>Herring in October, skrei in January — the calendar is written by the water.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="/src/pages/catch.js"></script>
+</body>
+</html>

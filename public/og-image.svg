@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#12313B"/>
+  <rect x="0" y="540" width="1200" height="90" fill="#0B232B"/>
+  <path d="M0 540 Q300 500 600 540 T1200 540" stroke="#7FA8AD" stroke-width="3" fill="none" opacity="0.6"/>
+  <text x="100" y="290" font-family="Arial, sans-serif" font-weight="bold" font-size="150" fill="#F7F5F0">Havne</text>
+  <text x="102" y="360" font-family="Arial, sans-serif" font-weight="bold" font-size="44" fill="#E2703A">still swimming this morning</text>
+  <text x="102" y="450" font-family="Arial, sans-serif" font-size="26" fill="#7FA8AD" letter-spacing="6">BERGEN FISH MARKET · OPEN DAILY 07:00</text>
+  <text x="102" y="510" font-family="Arial, sans-serif" font-size="22" fill="#EBE7DD">Family stalls · the daily catch from the fjords · since 1928</text>
+  <rect x="102" y="560" width="180" height="4" fill="#E2703A"/>
+</svg>
